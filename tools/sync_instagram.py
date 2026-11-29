@@ -115,8 +115,12 @@ def main():
         total += v or 0
         r = known.get(code)
         if r:
-            if v is not None and v != r.get("views"):
-                r["views"] = v; changed = True
+            # views = אינסטגרם+פייסבוק (v_meta, כמו בתובנות) + טיקטוק (v_tt, נאסף ידנית). המספר רק עולה.
+            if v is not None and v > r.get("v_meta", 0):
+                r["v_meta"] = v; changed = True
+            combined = r.get("v_meta", r.get("views", 0)) + r.get("v_tt", 0)
+            if combined > r.get("views", 0):
+                r["views"] = combined; changed = True
             continue
         day = (m.get("timestamp") or "")[:10]
         if not code or code in skip or day < since or not m.get("media_url"):
@@ -129,12 +133,13 @@ def main():
             continue
         cat = category_of(m.get("caption"))
         r = {"id": key, "cat": cat, "cats": [cat], "date": day, "title": title_of(m.get("caption")),
-             "views": v, "video": video, "full": full, "poster": poster, "ig": m.get("permalink"), "auto": True}
+             "views": v, "v_meta": v, "video": video, "full": full, "poster": poster, "ig": m.get("permalink"), "auto": True}
         reels.insert(0, r); known[code] = r; added.append(code); changed = True
 
     stats = data.setdefault("stats", {})
     if me.get("followers_count"):
         stats["followers"] = me["followers_count"]
+    total += sum(r.get("v_tt", 0) for r in reels)  # טיקטוק נכנס לסך הכולל
     if total > stats.get("views", 0):
         stats["views"] = total
     mv = month_views()

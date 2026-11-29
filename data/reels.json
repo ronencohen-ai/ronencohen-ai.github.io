@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-29",
  "whatsapp": "972523479482",
  "stats": {
-  "views": 1632196,
+  "views": 2104709,
   "reels": 30,
   "followers": 2220,
   "month_views": 557866
@@ -27,9 +27,12 @@
    "short_en": "Patrick's",
    "pitch_en": "We sat at Patrick's and decided to surprise Tzachi: his burger, from the grill to the plate.",
    "goal_en": "Restaurants: a dish you can smell through the screen.",
-   "views": 879,
+   "views": 2229,
    "wheel_mid": true,
-   "sort_date": "2026-10-14"
+   "sort_date": "2026-10-14",
+   "v_meta": 1591,
+   "v_fb": 510,
+   "v_tt": 638
   },
   {
    "id": "miel",
@@ -41,7 +44,7 @@
    "title": "Miel by Daniel",
    "short": "Miel by Daniel",
    "pitch": "סרט אופנה לקולקציה של דניאל גרינברג לאופנת מיאל.",
-   "views": 1286,
+   "views": 2034,
    "ig": "https://www.instagram.com/reel/Dfeidi5OlwL/",
    "video": "media/miel.mp4",
    "full": "media/miel.full.mp4",
@@ -51,7 +54,10 @@
    "pitch_en": "A fashion film for Daniel Greenberg's collection for Miel fashion.",
    "pinned": 4,
    "goal": "הקולקציה של דניאל גרינברג: תצוגת אופנה יוקרתית בלי מסלול אמיתי.",
-   "goal_en": "Daniel Greenberg's collection: a luxury fashion show with no real runway."
+   "goal_en": "Daniel Greenberg's collection: a luxury fashion show with no real runway.",
+   "v_meta": 1611,
+   "v_fb": 612,
+   "v_tt": 423
   },
   {
    "id": "dance",
@@ -64,14 +70,17 @@
    "title": "היא אמרה כן. עכשיו מתאמנים.",
    "short": "עכשיו מתאמנים",
    "pitch": "ההמשך של \"היא אמרה לו כן\": אותם תינוקות, הריקוד הראשון.",
-   "views": 71800,
+   "views": 96870,
    "ig": "https://www.instagram.com/reel/DfPGh9iORMG/",
    "video": "media/dance.mp4",
    "full": "media/dance.full.mp4",
    "poster": "media/dance.webp",
    "title_en": "She said yes. Now they rehearse.",
    "short_en": "Now they rehearse",
-   "pitch_en": "The sequel to “She said yes”: the same babies, the first dance."
+   "pitch_en": "The sequel to “She said yes”: the same babies, the first dance.",
+   "v_meta": 96224,
+   "v_fb": 607,
+   "v_tt": 646
   },
   {
    "id": "mizmor",
@@ -83,14 +92,17 @@
    "title": "אמרתם תודה לאבא?",
    "short": "מזמור לתודה",
    "pitch": "מזמור לתודה, על הרגעים שבהם אומרים תודה.",
-   "views": 6974,
+   "views": 7610,
    "ig": "https://www.instagram.com/reel/DfEbZI4OoEP/",
    "video": "media/mizmor.mp4",
    "full": "media/mizmor.full.mp4",
    "poster": "media/mizmor.webp",
    "title_en": "Did you thank Dad?",
    "short_en": "A song of thanks",
-   "pitch_en": "A song of thanks, for the moments we say thank you."
+   "pitch_en": "A song of thanks, for the moments we say thank you.",
+   "v_meta": 7094,
+   "v_fb": 907,
+   "v_tt": 516
   },
   {
    "id": "inspire",
@@ -102,7 +114,7 @@
    "title": "סרטון גיוס עובדים ל-InspireMD",
    "short": "גיוס עובדים ל-InspireMD",
    "pitch": "סרטון גיוס עובדים למקום שאסור להיכנס אליו: חדר נקי של מכשור רפואי.",
-   "views": 1395,
+   "views": 1811,
    "ig": "https://www.instagram.com/reel/De8viqGOtCI/",
    "video": "media/inspire.mp4",
    "full": "media/inspire.full.mp4",
@@ -112,7 +124,10 @@
    "pitch_en": "A recruitment video for a place you're not allowed into: a medical-device cleanroom.",
    "pinned": 7,
    "goal": "חברה: סרטון גיוס עובדים שמציג את מקום העבודה.",
-   "goal_en": "Company: a recruitment film that sells the workplace."
+   "goal_en": "Company: a recruitment film that sells the workplace.",
+   "v_meta": 1460,
+   "v_fb": 593,
+   "v_tt": 351
   },
   {
    "id": "velvet",
@@ -123,7 +138,7 @@
    "date": "2026-10-21",
    "title": "VELVET FREEDOM",
    "why": "פרסומת בושם לאביבית בר זוהר. 62 אלף צפיות.",
-   "views": 64600,
+   "views": 67342,
    "video": "media/velvet.mp4",
    "poster": "media/velvet.webp",
    "ig": "https://www.instagram.com/reel/DeykfUeO7IN/",
@@ -135,7 +150,10 @@
    "pitch_en": "VELVET FREEDOM. A perfume ad for Avivit Bar Zohar.",
    "pinned": 2,
    "goal": "בושם של אביבית בר זוהר: עולם יוקרתי שנבנה סביב הבקבוק.",
-   "goal_en": "Avivit Bar Zohar's perfume: a luxury world built around the bottle."
+   "goal_en": "Avivit Bar Zohar's perfume: a luxury world built around the bottle.",
+   "v_meta": 66758,
+   "v_fb": 3503,
+   "v_tt": 584
   },
   {
    "id": "yes",
@@ -147,7 +165,7 @@
    "date": "2026-10-19",
    "title": "היא אמרה לו כן",
    "why": "הצעת נישואין של שני תינוקות. 300 אלף צפיות ו-7,000 שיתופים בשבוע הראשון.",
-   "views": 355000,
+   "views": 399089,
    "video": "media/yes.mp4",
    "poster": "media/yes.webp",
    "ig": "https://www.instagram.com/reel/DerAY11OaNE/",
@@ -156,7 +174,10 @@
    "pitch": "שני תינוקות, הצעת נישואין אחת. 7,000 שיתופים בשבוע הראשון.",
    "title_en": "She said yes",
    "short_en": "She said yes",
-   "pitch_en": "Two babies, one proposal. 7,000 shares in the first week."
+   "pitch_en": "Two babies, one proposal. 7,000 shares in the first week.",
+   "v_meta": 398491,
+   "v_fb": 1607,
+   "v_tt": 598
   },
   {
    "id": "plasto",
@@ -167,7 +188,7 @@
    "date": "2026-10-15",
    "title": "לכל חלון ראווה יש את הפרזנטור שלו",
    "why": "פרסומת למארז פרימיום של פלסטו-ווק.",
-   "views": 3445,
+   "views": 4262,
    "video": "media/plasto.mp4",
    "poster": "media/plasto.webp",
    "ig": "https://www.instagram.com/reel/DegRM5xOsqB/",
@@ -177,7 +198,10 @@
    "pitch_en": "An ad for Plasto-Wok's premium box.",
    "pinned": 6,
    "goal": "הפרזנטור הכי צבעוני שעמד אי פעם בחלון ראווה.",
-   "goal_en": "The most colorful presenter ever to stand in a shop window."
+   "goal_en": "The most colorful presenter ever to stand in a shop window.",
+   "v_meta": 3660,
+   "v_fb": 814,
+   "v_tt": 602
   },
   {
    "id": "tv",
@@ -185,7 +209,7 @@
    "date": "2026-10-13",
    "title": "הקליפ שלי שודר ברשת 13",
    "why": "גיא לרר שידר את הסרטון ב'הצינור' וקרא לי 'הגאון שהיה אחראי על הסרטון הזה'.",
-   "views": 7379,
+   "views": 8444,
    "video": "media/tv.mp4",
    "poster": "media/tv.webp",
    "ig": "https://www.instagram.com/reel/DebJRnnOrHf/",
@@ -198,7 +222,10 @@
    "title_en": "My clip aired on Channel 13",
    "short_en": "Aired on Channel 13",
    "pitch_en": "Guy Lerer aired the video on “HaTzinor” and called me “the genius behind this video”.",
-   "pinned": 1
+   "pinned": 1,
+   "v_meta": 7569,
+   "v_fb": 3520,
+   "v_tt": 875
   },
   {
    "id": "kevin",
@@ -206,7 +233,7 @@
    "date": "2026-10-13",
    "title": "קווין כץ. שרוף על הפועל פתח תקווה.",
    "why": "דמות שנולדה ביציע. 27 אלף צפיות ו-800 שיתופים ביום הראשון, רובם מאוהדים שהעבירו הלאה.",
-   "views": 49600,
+   "views": 91910,
    "video": "media/kevin.mp4",
    "poster": "media/kevin.webp",
    "ig": "https://www.instagram.com/reel/DecGxIoIsS3/",
@@ -217,7 +244,10 @@
    "full": "media/kevin.full.mp4",
    "pitch": "קווין כץ, שרוף על הפועל פתח תקווה. 800 שיתופים ביום הראשון.",
    "title_en": "Kevin Katz. Hapoel Petah Tikva till the end.",
-   "pitch_en": "Kevin Katz, die-hard Hapoel Petah Tikva fan. 800 shares on day one."
+   "pitch_en": "Kevin Katz, die-hard Hapoel Petah Tikva fan. 800 shares on day one.",
+   "v_meta": 50910,
+   "v_fb": 9838,
+   "v_tt": 41000
   },
   {
    "id": "einav",
@@ -225,7 +255,7 @@
    "date": "2026-10-08",
    "title": "הוורוד לא בבקבוק. הוא בך.",
    "why": "פרסומת שעשיתי למותג של עינב בובליל.",
-   "views": 115000,
+   "views": 116640,
    "video": "media/einav.mp4",
    "poster": "media/einav.webp",
    "ig": "https://www.instagram.com/reel/DeOQzmFuLsr/",
@@ -243,7 +273,10 @@
    "spotline": "פרסומת שעשיתי למותג של עינב בובליל.",
    "spotline_en": "An ad I made for Einav Bublil's brand.",
    "goal": "קוסמטיקה: מוצר קטן שהופך לסיפור.",
-   "goal_en": "Cosmetics: a small product turned into a story."
+   "goal_en": "Cosmetics: a small product turned into a story.",
+   "v_meta": 115894,
+   "v_fb": 1275,
+   "v_tt": 746
   },
   {
    "id": "tzinor",
@@ -251,7 +284,7 @@
    "date": "2026-10-04",
    "title": "הבוקר של גיא לרר",
    "why": "וואן-שוט בצינורות עד האולפן. גיא לרר ביקש לשדר אותו, והוא עלה ברשת 13.",
-   "views": 185000,
+   "views": 187087,
    "video": "media/tzinor.mp4",
    "poster": "media/tzinor.webp",
    "ig": "https://www.instagram.com/reel/DeERLe7uurI/",
@@ -264,14 +297,17 @@
    "pitch": "וואן-שוט בצינורות עד האולפן. גיא לרר ביקש לשדר אותו.",
    "title_en": "Guy Lerer's morning",
    "short_en": "Guy Lerer's morning",
-   "pitch_en": "A one-shot through the pipes, all the way to the studio. Guy Lerer asked to air it."
+   "pitch_en": "A one-shot through the pipes, all the way to the studio. Guy Lerer asked to air it.",
+   "v_meta": 186332,
+   "v_fb": 11085,
+   "v_tt": 755
   },
   {
    "id": "fz1073",
    "cat": "viral",
    "date": "2026-09-30",
    "title": "תודה לקדוש ברוך הוא על הנס",
-   "views": 334000,
+   "views": 339005,
    "video": "media/fz1073.mp4",
    "poster": "media/fz1073.webp",
    "ig": "https://www.instagram.com/reel/Dd6pXBQuxao/",
@@ -283,7 +319,10 @@
    "pitch": "תודה לקדוש ברוך הוא על הנס.",
    "title_en": "Thank God for the miracle",
    "short_en": "The in-flight miracle",
-   "pitch_en": "Thank God for the miracle."
+   "pitch_en": "Thank God for the miracle.",
+   "v_meta": 335198,
+   "v_fb": 12806,
+   "v_tt": 3807
   },
   {
    "id": "gvir",
@@ -302,7 +341,10 @@
    "title_en": "Blind love",
    "short_en": "Blind love",
    "pitch_en": "Satire: Ben Gvir and Tali Gottlieb dance ballet.",
-   "views": 4764
+   "views": 5629,
+   "v_meta": 4810,
+   "v_fb": 1785,
+   "v_tt": 819
   },
   {
    "id": "halfmil",
@@ -321,7 +363,10 @@
    "title_en": "How I hit half a million views in one weekend",
    "short_en": "Half a million in a weekend",
    "pitch_en": "What made the red-card lulav reel go viral.",
-   "views": 3892
+   "views": 5878,
+   "v_meta": 3959,
+   "v_fb": 1643,
+   "v_tt": 1919
   },
   {
    "id": "abufrahi",
@@ -329,7 +374,7 @@
    "date": "2026-09-25",
    "title": "כרטיס אדום על נענוע",
    "why": "יותר מחצי מיליון צפיות בסוף שבוע אחד, באינסטגרם ובטיקטוק.",
-   "views": 388000,
+   "views": 723291,
    "video": "media/abufrahi.mp4",
    "poster": "media/abufrahi.webp",
    "ig": "https://www.instagram.com/reel/DdtwdmlIb8K/",
@@ -342,7 +387,10 @@
    "pitch": "כרטיס אדום על נענוע. יותר מחצי מיליון צפיות בסוף שבוע אחד.",
    "title_en": "A red card for the lulav shake",
    "short_en": "Red card",
-   "pitch_en": "A red card for the lulav shake. Over half a million views in one weekend."
+   "pitch_en": "A red card for the lulav shake. Over half a million views in one weekend.",
+   "v_meta": 389291,
+   "v_fb": 90331,
+   "v_tt": 334000
   },
   {
    "id": "sukkot",
@@ -358,9 +406,12 @@
    ],
    "full": "media/sukkot.full.mp4",
    "pitch": "את מי הייתם מזמינים לסוכה?",
-   "views": 2682,
+   "views": 3744,
    "title_en": "Who would you invite to your sukkah?",
-   "pitch_en": "Who would you invite to your sukkah?"
+   "pitch_en": "Who would you invite to your sukkah?",
+   "v_meta": 2712,
+   "v_fb": 519,
+   "v_tt": 1032
   },
   {
    "id": "kippur",
@@ -373,11 +424,14 @@
    "cats": [
     "holiday"
    ],
-   "views": 3314,
+   "views": 4444,
    "full": "media/kippur.full.mp4",
    "pitch": "בין אדם לחברו.",
    "title_en": "Between one person and another",
-   "pitch_en": "Between one person and another."
+   "pitch_en": "Between one person and another.",
+   "v_meta": 3339,
+   "v_fb": 613,
+   "v_tt": 1105
   },
   {
    "id": "rosh",
@@ -392,16 +446,19 @@
    ],
    "full": "media/rosh.full.mp4",
    "pitch": "שנה טובה, בדבש ובזריחה.",
-   "views": 1539,
+   "views": 2182,
    "title_en": "Happy New Year, in honey and sunrise",
-   "pitch_en": "Happy New Year, in honey and sunrise."
+   "pitch_en": "Happy New Year, in honey and sunrise.",
+   "v_meta": 1567,
+   "v_fb": 612,
+   "v_tt": 615
   },
   {
    "id": "menny",
    "cat": "funny",
    "date": "2026-09-08",
    "title": "מצעד החיקויים, בגרסה אמיתית",
-   "views": 14000,
+   "views": 14927,
    "video": "media/menny.mp4",
    "poster": "media/menny.webp",
    "ig": "https://www.instagram.com/reel/DdBdRcSuNWb/",
@@ -412,7 +469,10 @@
    "full": "media/menny.full.mp4",
    "pitch": "מצעד החיקויים, בגרסה אמיתית.",
    "title_en": "The impressions parade, for real",
-   "pitch_en": "The impressions parade, for real."
+   "pitch_en": "The impressions parade, for real.",
+   "v_meta": 14158,
+   "v_fb": 544,
+   "v_tt": 769
   },
   {
    "id": "rotem",
@@ -425,14 +485,17 @@
    "cats": [
     "ads"
    ],
-   "views": 6294,
+   "views": 7079,
    "full": "media/rotem.full.mp4",
    "pitch": "מיקרובליידינג, פרסומת קולנועית.",
    "title_en": "Microblading, a cinematic ad",
    "pitch_en": "Microblading, a cinematic ad.",
    "pinned": 5,
    "goal": "מיקרובליידינג שמצולם כמו טריילר הוליוודי.",
-   "goal_en": "Microblading shot like a Hollywood trailer."
+   "goal_en": "Microblading shot like a Hollywood trailer.",
+   "v_meta": 6391,
+   "v_fb": 775,
+   "v_tt": 688
   },
   {
    "id": "tesla",
@@ -453,7 +516,10 @@
    "short_en": "Save The Date",
    "pitch_en": "It looks like a parking ticket on the Tesla. Inside: Maya and Daniel are getting married.",
    "goal_en": "Events: an invitation nobody can miss.",
-   "views": 1473
+   "views": 1846,
+   "v_meta": 1495,
+   "v_fb": 709,
+   "v_tt": 351
   },
   {
    "id": "ligat",
@@ -474,7 +540,10 @@
    "pitch_en": "One referee, every color of the league. A teaser for Israel's Premier League.",
    "goal_en": "Sports: every team in one player.",
    "ig": "https://www.instagram.com/reel/DcSvlPvOUJp/",
-   "views": 2724
+   "views": 3160,
+   "v_meta": 2747,
+   "v_fb": 0,
+   "v_tt": 413
   },
   {
    "id": "vaknin",
@@ -482,7 +551,7 @@
    "title": "גברת וקנין",
    "short": "גברת וקנין",
    "pitch": "הכלה שעוד לא מבינה שהיא מתחתנת, עד שהדי-ג'יי עולים לבמה.",
-   "views": 1190,
+   "views": 1212,
    "ig": "https://www.instagram.com/reel/DcEZvdrMfJv/",
    "cat": "dj",
    "cats": [
@@ -494,7 +563,10 @@
    "pt": 2.0,
    "title_en": "Mrs. Vaknin",
    "short_en": "Mrs. Vaknin",
-   "pitch_en": "The bride who still doesn't get she's getting married, until the DJs take the stage."
+   "pitch_en": "The bride who still doesn't get she's getting married, until the DJs take the stage.",
+   "v_meta": 1212,
+   "v_fb": 0,
+   "v_tt": 0
   },
   {
    "id": "drop",
@@ -502,7 +574,7 @@
    "title": "רגע לפני הדרופ",
    "short": "רגע לפני הדרופ",
    "pitch": "קאלופה על הבמה, והאולם מתפוצץ. נעשה יחד עם רן נוריאני.",
-   "views": 1260,
+   "views": 1279,
    "ig": "https://www.instagram.com/reel/DbgXijOMWlf/",
    "cat": "dj",
    "cats": [
@@ -514,7 +586,10 @@
    "pt": 1.0,
    "title_en": "Right before the drop",
    "short_en": "Right before the drop",
-   "pitch_en": "Kalopa on stage, and the hall explodes. Made with Ran Nuriani."
+   "pitch_en": "Kalopa on stage, and the hall explodes. Made with Ran Nuriani.",
+   "v_meta": 1279,
+   "v_fb": 0,
+   "v_tt": 0
   },
   {
    "id": "bentzur",
@@ -534,7 +609,10 @@
    "short_en": "Ben Tzur · My Wife",
    "pitch_en": "An animated music video for Ben Tzur's song.",
    "ig": "https://www.instagram.com/reel/DbVba4XsjOA/",
-   "views": 541
+   "views": 1492,
+   "v_meta": 556,
+   "v_fb": 0,
+   "v_tt": 936
   },
   {
    "id": "frisbee",
@@ -542,7 +620,7 @@
    "title": "טוב שיש שניים",
    "short": "טוב שיש שניים",
    "pitch": "פריסבי של קאלופה, מהחופה ועד הצוק.",
-   "views": 1181,
+   "views": 1200,
    "ig": "https://www.instagram.com/reel/DbOVubcM0sj/",
    "cat": "dj",
    "cats": [
@@ -553,7 +631,10 @@
    "poster": "media/frisbee.webp",
    "title_en": "Good thing there are two",
    "short_en": "Good thing there are two",
-   "pitch_en": "A Kalopa frisbee, from the chuppah to the cliff."
+   "pitch_en": "A Kalopa frisbee, from the chuppah to the cliff.",
+   "v_meta": 1200,
+   "v_fb": 0,
+   "v_tt": 0
   },
   {
    "id": "babies",
@@ -561,7 +642,7 @@
    "title": "עוד לא הייתם בחתונה כזו",
    "short": "חתונת התינוקות",
    "pitch": "חתונה שכל האורחים בה תינוקות, והדי-ג'יי בהלם.",
-   "views": 1381,
+   "views": 1410,
    "ig": "https://www.instagram.com/reel/Daz4BxQukFG/",
    "cat": "dj",
    "cats": [
@@ -572,7 +653,10 @@
    "poster": "media/babies.webp",
    "title_en": "You've never been to a wedding like this",
    "short_en": "The babies' wedding",
-   "pitch_en": "A wedding where every guest is a baby, and the DJ is in shock."
+   "pitch_en": "A wedding where every guest is a baby, and the DJ is in shock.",
+   "v_meta": 1410,
+   "v_fb": 0,
+   "v_tt": 0
   }
  ],
  "sync_since": "2026-11-09"
