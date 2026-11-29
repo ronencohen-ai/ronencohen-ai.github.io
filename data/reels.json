@@ -27,7 +27,9 @@
    "short_en": "Patrick's",
    "pitch_en": "We sat at Patrick's and decided to surprise Tzachi: his burger, from the grill to the plate.",
    "goal_en": "Restaurants: a dish you can smell through the screen.",
-   "views": 879
+   "views": 879,
+   "wheel_mid": true,
+   "sort_date": "2026-10-14"
   },
   {
    "id": "miel",
