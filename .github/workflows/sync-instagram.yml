@@ -27,11 +27,14 @@ jobs:
       - name: משיכה מהאינסטגרם
         run: python3 tools/sync_instagram.py
 
+      - name: עדכון השכבה למנועי חיפוש
+        run: python3 tools/build_seo.py
+
       - name: העלאה לאתר
         run: |
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"
-          git add data media
+          git add data media index.html sitemap.xml robots.txt llms.txt
           git diff --cached --quiet || (git commit -m "עדכון אוטומטי מהאינסטגרם" && git push)
 
       # הטוקן של אינסטגרם פג אחרי 60 יום. אם יש GH_PAT, מחדשים אותו כל בוקר ושומרים בחזרה.
