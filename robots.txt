@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ronencohen-ai.github.io/sitemap.xml
+Sitemap: https://ronencohenai.com/sitemap.xml
