@@ -31,28 +31,6 @@
    "v_meta": 1558
   },
   {
-   "id": "tami4",
-   "cat": "ads",
-   "cats": [
-    "ads"
-   ],
-   "date": "2026-12-15",
-   "ig": "https://www.instagram.com/reel/Dg9xIQVI3fz/",
-   "title": "First day on the job",
-   "short": "תמי 4",
-   "pitch": "פרסומת ספק לתמי 4: טיפת מים ביום הראשון שלה בעבודה, עוברת את כל מחלקות הטיהור עד לכוס של הילדה.",
-   "goal": "מוצרי בית: טכנולוגיה יבשה שהופכת לסיפור עם דמויות.",
-   "title_en": "First day on the job",
-   "short_en": "Tami4",
-   "pitch_en": "A spec ad for Tami4: a water drop on her first day at work, passing every purification department on the way to a little girl's glass.",
-   "goal_en": "Home appliances: dry technology turned into a story with characters.",
-   "video": "media/tami4.mp4",
-   "full": "media/tami4.full.mp4",
-   "poster": "media/tami4.webp",
-   "views": 1420,
-   "v_meta": 1420
-  },
-  {
    "id": "weddings",
    "cat": "dj",
    "cats": [
@@ -769,6 +747,7 @@
  "sync_since": "2026-11-09",
  "skip": [
   "DYt0RUyMvOc",
-  "DZXLMq8sM53"
+  "DZXLMq8sM53",
+  "Dg9xIQVI3fz"
  ]
 }
