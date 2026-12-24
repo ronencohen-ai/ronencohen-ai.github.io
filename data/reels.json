@@ -766,5 +766,9 @@
    "v_tt": 0
   }
  ],
- "sync_since": "2026-11-09"
+ "sync_since": "2026-11-09",
+ "skip": [
+  "DYt0RUyMvOc",
+  "DZXLMq8sM53"
+ ]
 }
