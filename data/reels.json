@@ -28,7 +28,8 @@
    "full": "media/pelican.full.mp4",
    "poster": "media/pelican.webp",
    "views": 1558,
-   "v_meta": 1558
+   "v_meta": 1558,
+   "wheel": 3
   },
   {
    "id": "weddings",
@@ -91,7 +92,8 @@
    "full": "media/squishy.full.mp4",
    "poster": "media/squishy.webp",
    "views": 1382,
-   "v_meta": 1382
+   "v_meta": 1382,
+   "wheel": 5
   },
   {
    "id": "patricks",
@@ -117,7 +119,8 @@
    "sort_date": "2026-10-14",
    "v_meta": 1793,
    "v_fb": 510,
-   "v_tt": 638
+   "v_tt": 638,
+   "wheel": 7
   },
   {
    "id": "miel",
@@ -142,7 +145,8 @@
    "goal_en": "Daniel Greenberg's collection: a luxury fashion show with no real runway.",
    "v_meta": 1752,
    "v_fb": 612,
-   "v_tt": 423
+   "v_tt": 423,
+   "wheel": 4
   },
   {
    "id": "dance",
@@ -212,7 +216,8 @@
    "goal_en": "Company: a recruitment film that sells the workplace.",
    "v_meta": 1518,
    "v_fb": 593,
-   "v_tt": 351
+   "v_tt": 351,
+   "wheel": 9
   },
   {
    "id": "velvet",
@@ -238,7 +243,8 @@
    "goal_en": "Avivit Bar Zohar's perfume: a luxury world built around the bottle.",
    "v_meta": 68800,
    "v_fb": 3503,
-   "v_tt": 584
+   "v_tt": 584,
+   "wheel": 1
   },
   {
    "id": "yes",
@@ -286,7 +292,8 @@
    "goal_en": "The most colorful presenter ever to stand in a shop window.",
    "v_meta": 3897,
    "v_fb": 814,
-   "v_tt": 602
+   "v_tt": 602,
+   "wheel": 8
   },
   {
    "id": "tv",
@@ -361,7 +368,8 @@
    "goal_en": "Cosmetics: a small product turned into a story.",
    "v_meta": 116000,
    "v_fb": 1275,
-   "v_tt": 746
+   "v_tt": 746,
+   "wheel": 2
   },
   {
    "id": "tzinor",
@@ -580,7 +588,8 @@
    "goal_en": "Microblading shot like a Hollywood trailer.",
    "v_meta": 6495,
    "v_fb": 775,
-   "v_tt": 688
+   "v_tt": 688,
+   "wheel": 6
   },
   {
    "id": "tesla",
@@ -604,7 +613,8 @@
    "views": 1865,
    "v_meta": 1514,
    "v_fb": 709,
-   "v_tt": 351
+   "v_tt": 351,
+   "wheel": 11
   },
   {
    "id": "ligat",
@@ -628,7 +638,8 @@
    "views": 3178,
    "v_meta": 2765,
    "v_fb": 0,
-   "v_tt": 413
+   "v_tt": 413,
+   "wheel": 10
   },
   {
    "id": "vaknin",

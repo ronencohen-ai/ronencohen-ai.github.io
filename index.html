@@ -575,10 +575,14 @@ footer a{color:var(--ink-soft)}
     const setN=(id,n)=>{const e=document.getElementById(id);if(e&&n){e.dataset.count=n;e.textContent=fmt(n)}};
     setN("pr-total",data.stats?.views); setN("pr-month",data.stats?.month_views);
     setN("pr-max",Math.max(0,...(data.reels||[]).map(r=>r.views||0)));
-    const P=pinned.filter(r=>r.id!=="tv"),LAST=all.filter(r=>r.wheel_last),MID=all.filter(r=>r.wheel_mid&&!r.pinned),rest=all.filter(r=>!P.includes(r)&&!r.wheel_last&&!r.wheel_mid).sort((a,b)=>(b.views||0)-(a.views||0));
-    // הקרוסלה: כל הסרטונים באתר (24.12, רונן). בסוף: מה שמסומן wheel_last (בן צור), אחרי הסיבוב המלא ולפני שחוזרים לפרסומות
-    // wheel_mid (ההמבורגר של פטריקס): נכנס לגלגל בלי קשר לצפיות, אחרי הוויראליים ולא בין הראשונים
-    wheel(document.getElementById("fan"),[...P.slice(0,4),...rest,...MID,...LAST,...P.slice(4).reverse()]);
+    // הקרוסלה (24.12, רונן): כל הסרטונים, והפרסומות קודם. סדר הפרסומות = השדה wheel ב-reels.json (הטובות ראשונות).
+    // פרסומת חדשה בלי wheel נכנסת אחרי המדורגות לפי צפיות; אחריהן כל השאר לפי צפיות; wheel_last בסוף.
+    // שלוש המדורגות האחרונות יושבות בסוף הסבב, כך שגם בצד השני של הכרטיס הראשון רואים פרסומות.
+    const isAdW=r=>(r.cats||[r.cat]).includes("ads"), byV=(a,b)=>(b.views||0)-(a.views||0);
+    const W=all.filter(r=>r.wheel).sort((a,b)=>a.wheel-b.wheel), LAST=all.filter(r=>r.wheel_last&&!r.wheel);
+    const adsR=all.filter(r=>!r.wheel&&!r.wheel_last&&isAdW(r)).sort(byV), rest=all.filter(r=>!r.wheel&&!r.wheel_last&&!isAdW(r)).sort(byV);
+    const cut=Math.max(0,W.length-3);
+    wheel(document.getElementById("fan"),[...W.slice(0,cut),...adsR,...rest,...LAST,...W.slice(cut).reverse()]);
 
     const s=reels.find(r=>r.spotlight)||pinned[0];
     const sm=document.getElementById("spot-media"); sm.dataset.open=s.id; sm.dataset.auto="";
