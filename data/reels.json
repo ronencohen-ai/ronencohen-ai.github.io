@@ -2,7 +2,7 @@
  "updated": "2026-12-24",
  "whatsapp": "972523479482",
  "stats": {
-  "views": 2140490,
+  "views": 2140500,
   "reels": 35,
   "followers": 2605,
   "month_views": 557866
@@ -27,8 +27,8 @@
    "video": "media/pelican.mp4",
    "full": "media/pelican.full.mp4",
    "poster": "media/pelican.webp",
-   "views": 1556,
-   "v_meta": 1556
+   "views": 1558,
+   "v_meta": 1558
   },
   {
    "id": "tami4",
@@ -49,8 +49,8 @@
    "video": "media/tami4.mp4",
    "full": "media/tami4.full.mp4",
    "poster": "media/tami4.webp",
-   "views": 1416,
-   "v_meta": 1416
+   "views": 1420,
+   "v_meta": 1420
   },
   {
    "id": "weddings",
@@ -134,10 +134,10 @@
    "short_en": "Patrick's",
    "pitch_en": "We sat at Patrick's and decided to surprise Tzachi: his burger, from the grill to the plate.",
    "goal_en": "Restaurants: a dish you can smell through the screen.",
-   "views": 2430,
+   "views": 2431,
    "wheel_mid": true,
    "sort_date": "2026-10-14",
-   "v_meta": 1792,
+   "v_meta": 1793,
    "v_fb": 510,
    "v_tt": 638
   },
@@ -295,7 +295,7 @@
    "date": "2026-10-15",
    "title": "לכל חלון ראווה יש את הפרזנטור שלו",
    "why": "פרסומת למארז פרימיום של פלסטו-ווק.",
-   "views": 4498,
+   "views": 4499,
    "video": "media/plasto.mp4",
    "poster": "media/plasto.webp",
    "ig": "https://www.instagram.com/reel/DegRM5xOsqB/",
@@ -306,7 +306,7 @@
    "pinned": 6,
    "goal": "הפרזנטור הכי צבעוני שעמד אי פעם בחלון ראווה.",
    "goal_en": "The most colorful presenter ever to stand in a shop window.",
-   "v_meta": 3896,
+   "v_meta": 3897,
    "v_fb": 814,
    "v_tt": 602
   },
@@ -592,7 +592,7 @@
    "cats": [
     "ads"
    ],
-   "views": 7181,
+   "views": 7183,
    "full": "media/rotem.full.mp4",
    "pitch": "מיקרובליידינג, פרסומת קולנועית.",
    "title_en": "Microblading, a cinematic ad",
@@ -600,7 +600,7 @@
    "pinned": 5,
    "goal": "מיקרובליידינג שמצולם כמו טריילר הוליוודי.",
    "goal_en": "Microblading shot like a Hollywood trailer.",
-   "v_meta": 6493,
+   "v_meta": 6495,
    "v_fb": 775,
    "v_tt": 688
   },
