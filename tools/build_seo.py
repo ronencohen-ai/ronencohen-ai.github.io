@@ -7,7 +7,7 @@
 import json, os, re, html, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://ronencohen-ai.github.io/"
+SITE = "https://ronencohenai.com/"
 IG = "https://www.instagram.com/ronencohen.ai/"
 
 d = json.load(open(os.path.join(ROOT, "data", "reels.json"), encoding="utf-8"))
