@@ -18,7 +18,7 @@ import subprocess, io
 def frame(t,sec):
     b=subprocess.run(["ffmpeg","-v","error","-ss",str(sec),"-i",os.path.join(ROOT,"media",t+".full.mp4"),"-frames:v","1","-f","image2pipe","-vcodec","png","-"],capture_output=True,check=True).stdout
     return Image.open(io.BytesIO(b)).convert("RGB")
-for i,(t,sec,y) in enumerate([("velvet",8.5,48),("patricks",1.2,152)]):
+for i,(t,sec,y) in enumerate([("velvet",4.5,48),("pelican",0.1,152)]):
     im=rounded(frame(t,sec).resize((240,427),Image.LANCZOS),24)
     og.paste(im,(40+i*258,y),im)
 d=ImageDraw.Draw(og)
@@ -30,7 +30,7 @@ small=ImageFont.truetype(os.path.join(F,"Fredoka-SemiBold.ttf"),30)
 foot="ronencohenai.com  ·  "+"רונן כהן"[::-1]
 d.text((1150-d.textlength(foot,font=small),565),foot,font=small,fill=SOFT)
 # שם קובץ חדש כדי שוואטסאפ לא יציג תצוגה שמורה ישנה
-og.save(os.path.join(ROOT,"img","og-2.jpg"),quality=88)
+og.save(os.path.join(ROOT,"img","og-3.jpg"),quality=88)
 for size,name in [(32,"favicon-32.png"),(180,"apple-touch-icon.png"),(512,"icon-512.png")]:
     im=Image.new("RGB",(size,size),BG); d=ImageDraw.Draw(im)
     f=ImageFont.truetype(os.path.join(F,"Fredoka-Bold.ttf"),int(size*.62))
