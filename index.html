@@ -582,7 +582,11 @@ footer a{color:var(--ink-soft)}
     const W=all.filter(r=>r.wheel).sort((a,b)=>a.wheel-b.wheel), LAST=all.filter(r=>r.wheel_last&&!r.wheel);
     const adsR=all.filter(r=>!r.wheel&&!r.wheel_last&&isAdW(r)).sort(byV), rest=all.filter(r=>!r.wheel&&!r.wheel_last&&!isAdW(r)).sort(byV);
     const cut=Math.max(0,W.length-3);
-    wheel(document.getElementById("fan"),[...W.slice(0,cut),...adsR,...rest,...LAST,...W.slice(cut).reverse()]);
+    // קישור לפי תחום (25.12, רונן): /?t=beauty וכו' פותח את הגלגל על הפרסומות של התחום. הדפים נבנים ב-tools/build_niches.py.
+    const NICHE={beauty:["einav","rotem","velvet"],food:["patricks","plasto"],fashion:["miel","velvet"],stay:["pelican","velvet"],home:["pelican","tesla"]};
+    let order=[...W.slice(0,cut),...adsR,...rest,...LAST,...W.slice(cut).reverse()];
+    {const nf=(NICHE[new URLSearchParams(location.search).get("t")]||[]).map(id=>BY[id]).filter(Boolean);if(nf.length)order=[...nf,...order.filter(r=>!nf.includes(r))]}
+    wheel(document.getElementById("fan"),order);
 
     const s=reels.find(r=>r.spotlight)||pinned[0];
     const sm=document.getElementById("spot-media"); sm.dataset.open=s.id; sm.dataset.auto="";
