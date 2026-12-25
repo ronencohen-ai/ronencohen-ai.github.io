@@ -40,7 +40,7 @@ graph = {"@context": "https://schema.org", "@graph": [
      "jobTitle": "יוצר סרטוני AI ופרסומות AI", "url": SITE, "image": SITE + "img/ronen.webp",
      "sameAs": [IG], "knowsLanguage": ["he", "en"]},
     {"@type": "ProfessionalService", "@id": SITE + "#service", "name": "RonenCohen.Ai · סרטוני AI ריאליסטיים",
-     "url": SITE, "image": SITE + "img/og.jpg", "founder": {"@id": SITE + "#ronen"},
+     "url": SITE, "image": SITE + "img/og-2.jpg", "founder": {"@id": SITE + "#ronen"},
      "description": "יוצר סרטוני AI ופרסומות AI לעסקים ולמותגים בישראל, שנראים כמו צילום אמיתי. "
                     "רעיון ותסריט מקוריים, הפקה מלאה ב-AI, סאונד, עריכה וכיתוב, וסבבי תיקונים. "
                     "פרסומות לעסקים, סרטוני השקה ופתיחת עסק, רילס ויראליים, קליפים, סרטוני תדמית, "

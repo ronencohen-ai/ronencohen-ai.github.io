@@ -13,16 +13,24 @@ def line(d,font,words,right,y,gap):
 def rounded(im,r):
     m=Image.new("L",im.size,0); ImageDraw.Draw(m).rounded_rectangle((0,0,*im.size),r,fill=255); im.putalpha(m); return im
 og=Image.new("RGB",(1200,630),BG)
-for i,(t,y) in enumerate([("abufrahi",70),("einav",160)]):
-    im=rounded(Image.open(os.path.join(ROOT,"media",t+".webp")).convert("RGB").resize((196,348)),22)
-    og.paste(im,(40+i*210,y),im)
+# שתי פרסומות (25.12.2026): פריים מתוך הסרטון המלא, לא הפוסטר
+import subprocess, io
+def frame(t,sec):
+    b=subprocess.run(["ffmpeg","-v","error","-ss",str(sec),"-i",os.path.join(ROOT,"media",t+".full.mp4"),"-frames:v","1","-f","image2pipe","-vcodec","png","-"],capture_output=True,check=True).stdout
+    return Image.open(io.BytesIO(b)).convert("RGB")
+for i,(t,sec,y) in enumerate([("velvet",8.5,48),("patricks",1.2,152)]):
+    im=rounded(frame(t,sec).resize((240,427),Image.LANCZOS),24)
+    og.paste(im,(40+i*258,y),im)
 d=ImageDraw.Draw(og)
 big=ImageFont.truetype(os.path.join(F,"Fredoka-Bold.ttf"),104)
 line(d,big,[("סרטוני",INK),("AI",INK)],1150,120,26)
-line(d,big,[("שעוצרים",SUN),("את",SUN)],1150,250,26)
-line(d,big,[("הגלילה.",SUN)],1150,380,26)
-d.text((40,560),"רונן כהן"[::-1]+"  ·  ronencohen.ai",font=ImageFont.truetype(os.path.join(F,"Fredoka-SemiBold.ttf"),30),fill=SOFT)
-og.save(os.path.join(ROOT,"img","og.jpg"),quality=86)
+line(d,big,[("קולנועיים",SUN)],1150,250,26)
+line(d,big,[("לעסקים.",SUN)],1150,380,26)
+small=ImageFont.truetype(os.path.join(F,"Fredoka-SemiBold.ttf"),30)
+foot="ronencohenai.com  ·  "+"רונן כהן"[::-1]
+d.text((1150-d.textlength(foot,font=small),565),foot,font=small,fill=SOFT)
+# שם קובץ חדש כדי שוואטסאפ לא יציג תצוגה שמורה ישנה
+og.save(os.path.join(ROOT,"img","og-2.jpg"),quality=88)
 for size,name in [(32,"favicon-32.png"),(180,"apple-touch-icon.png"),(512,"icon-512.png")]:
     im=Image.new("RGB",(size,size),BG); d=ImageDraw.Draw(im)
     f=ImageFont.truetype(os.path.join(F,"Fredoka-Bold.ttf"),int(size*.62))
