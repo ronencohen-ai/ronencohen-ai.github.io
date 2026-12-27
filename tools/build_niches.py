@@ -7,9 +7,10 @@ SRC=os.path.join(ROOT,"..","תצוגה-לפי-תחום")
 NICHES=[("beauty","ליופי"),("food","לאוכל"),("fashion","לאופנה"),("stay","לאירוח"),("home","לבית ולרכב")]
 DESC="2.1 מיליון צפיות, שידור ברשת 13, ופרסומות למותגים."
 for n,word in NICHES:
-    shutil.copyfile(os.path.join(SRC,f"og-{n}.jpg"),os.path.join(ROOT,"img",f"og-{n}.jpg"))
-    t=f"רונן כהן · סרטוני AI קולנועיים {word}"
-    img=f"https://ronencohenai.com/img/og-{n}.jpg"
+    shutil.copyfile(os.path.join(SRC,f"og-{n}-biz.jpg"),os.path.join(ROOT,"img",f"og-{n}-biz.jpg"))
+    # 27.12 (רונן): הכותרת תמיד "לעסקים", בכל התחומים. word נשאר רק לתיעוד.
+    t="רונן כהן · סרטוני AI קולנועיים לעסקים"
+    img=f"https://ronencohenai.com/img/og-{n}-biz.jpg"
     html=f"""<!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
