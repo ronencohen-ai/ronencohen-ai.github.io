@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-27",
  "whatsapp": "972523479482",
  "stats": {
-  "views": 2140500,
+  "views": 2140507,
   "reels": 35,
-  "followers": 2605,
+  "followers": 2609,
   "month_views": 557866
  },
  "reels": [
@@ -27,8 +27,8 @@
    "video": "media/pelican.mp4",
    "full": "media/pelican.full.mp4",
    "poster": "media/pelican.webp",
-   "views": 1558,
-   "v_meta": 1558,
+   "views": 1607,
+   "v_meta": 1607,
    "wheel": 3
   },
   {
@@ -48,8 +48,8 @@
    "video": "media/weddings.mp4",
    "full": "media/weddings.full.mp4",
    "poster": "media/weddings.webp",
-   "views": 3275,
-   "v_meta": 3275,
+   "views": 3281,
+   "v_meta": 3281,
    "wheel": 4
   },
   {
@@ -70,8 +70,8 @@
    "video": "media/snoring.mp4",
    "full": "media/snoring.full.mp4",
    "poster": "media/snoring.webp",
-   "views": 2986,
-   "v_meta": 2986
+   "views": 2992,
+   "v_meta": 2992
   },
   {
    "id": "squishy",
@@ -92,8 +92,8 @@
    "video": "media/squishy.mp4",
    "full": "media/squishy.full.mp4",
    "poster": "media/squishy.webp",
-   "views": 1382,
-   "v_meta": 1382,
+   "views": 1386,
+   "v_meta": 1386,
    "wheel": 6
   },
   {
@@ -115,10 +115,10 @@
    "short_en": "Patrick's",
    "pitch_en": "We sat at Patrick's and decided to surprise Tzachi: his burger, from the grill to the plate.",
    "goal_en": "Restaurants: a dish you can smell through the screen.",
-   "views": 2431,
+   "views": 2437,
    "wheel_mid": true,
    "sort_date": "2026-10-14",
-   "v_meta": 1793,
+   "v_meta": 1799,
    "v_fb": 510,
    "v_tt": 638,
    "wheel": 8
@@ -133,7 +133,7 @@
    "title": "Miel by Daniel",
    "short": "Miel by Daniel",
    "pitch": "סרט אופנה לקולקציה של דניאל גרינברג לאופנת מיאל.",
-   "views": 2175,
+   "views": 2177,
    "ig": "https://www.instagram.com/reel/Dfeidi5OlwL/",
    "video": "media/miel.mp4",
    "full": "media/miel.full.mp4",
@@ -144,7 +144,7 @@
    "pinned": 4,
    "goal": "הקולקציה של דניאל גרינברג: תצוגת אופנה יוקרתית בלי מסלול אמיתי.",
    "goal_en": "Daniel Greenberg's collection: a luxury fashion show with no real runway.",
-   "v_meta": 1752,
+   "v_meta": 1754,
    "v_fb": 612,
    "v_tt": 423,
    "wheel": 5
@@ -182,7 +182,7 @@
    "title": "אמרתם תודה לאבא?",
    "short": "מזמור לתודה",
    "pitch": "מזמור לתודה, על הרגעים שבהם אומרים תודה.",
-   "views": 7705,
+   "views": 7710,
    "ig": "https://www.instagram.com/reel/DfEbZI4OoEP/",
    "video": "media/mizmor.mp4",
    "full": "media/mizmor.full.mp4",
@@ -190,7 +190,7 @@
    "title_en": "Did you thank Dad?",
    "short_en": "A song of thanks",
    "pitch_en": "A song of thanks, for the moments we say thank you.",
-   "v_meta": 7189,
+   "v_meta": 7194,
    "v_fb": 907,
    "v_tt": 516
   },
@@ -204,7 +204,7 @@
    "title": "סרטון גיוס עובדים ל-InspireMD",
    "short": "גיוס עובדים ל-InspireMD",
    "pitch": "סרטון גיוס עובדים למקום שאסור להיכנס אליו: חדר נקי של מכשור רפואי.",
-   "views": 1869,
+   "views": 1872,
    "ig": "https://www.instagram.com/reel/De8viqGOtCI/",
    "video": "media/inspire.mp4",
    "full": "media/inspire.full.mp4",
@@ -215,7 +215,7 @@
    "pinned": 7,
    "goal": "חברה: סרטון גיוס עובדים שמציג את מקום העבודה.",
    "goal_en": "Company: a recruitment film that sells the workplace.",
-   "v_meta": 1518,
+   "v_meta": 1521,
    "v_fb": 593,
    "v_tt": 351,
    "wheel": 10
@@ -229,7 +229,7 @@
    "date": "2026-10-21",
    "title": "VELVET FREEDOM",
    "why": "פרסומת בושם לאביבית בר זוהר. 62 אלף צפיות.",
-   "views": 69384,
+   "views": 69484,
    "video": "media/velvet.mp4",
    "poster": "media/velvet.webp",
    "ig": "https://www.instagram.com/reel/DeykfUeO7IN/",
@@ -242,7 +242,7 @@
    "pinned": 2,
    "goal": "בושם של אביבית בר זוהר: עולם יוקרתי שנבנה סביב הבקבוק.",
    "goal_en": "Avivit Bar Zohar's perfume: a luxury world built around the bottle.",
-   "v_meta": 68800,
+   "v_meta": 68900,
    "v_fb": 3503,
    "v_tt": 584,
    "wheel": 1
@@ -257,7 +257,7 @@
    "date": "2026-10-19",
    "title": "היא אמרה לו כן",
    "why": "הצעת נישואין של שני תינוקות. 300 אלף צפיות ו-7,000 שיתופים בשבוע הראשון.",
-   "views": 414598,
+   "views": 415598,
    "video": "media/yes.mp4",
    "poster": "media/yes.webp",
    "ig": "https://www.instagram.com/reel/DerAY11OaNE/",
@@ -267,7 +267,7 @@
    "title_en": "She said yes",
    "short_en": "She said yes",
    "pitch_en": "Two babies, one proposal. 7,000 shares in the first week.",
-   "v_meta": 414000,
+   "v_meta": 415000,
    "v_fb": 1607,
    "v_tt": 598
   },
@@ -280,7 +280,7 @@
    "date": "2026-10-15",
    "title": "לכל חלון ראווה יש את הפרזנטור שלו",
    "why": "פרסומת למארז פרימיום של פלסטו-ווק.",
-   "views": 4499,
+   "views": 4528,
    "video": "media/plasto.mp4",
    "poster": "media/plasto.webp",
    "ig": "https://www.instagram.com/reel/DegRM5xOsqB/",
@@ -291,7 +291,7 @@
    "pinned": 6,
    "goal": "הפרזנטור הכי צבעוני שעמד אי פעם בחלון ראווה.",
    "goal_en": "The most colorful presenter ever to stand in a shop window.",
-   "v_meta": 3897,
+   "v_meta": 3926,
    "v_fb": 814,
    "v_tt": 602,
    "wheel": 9
@@ -302,7 +302,7 @@
    "date": "2026-10-13",
    "title": "הקליפ שלי שודר ברשת 13",
    "why": "גיא לרר שידר את הסרטון ב'הצינור' וקרא לי 'הגאון שהיה אחראי על הסרטון הזה'.",
-   "views": 8626,
+   "views": 8629,
    "video": "media/tv.mp4",
    "poster": "media/tv.webp",
    "ig": "https://www.instagram.com/reel/DebJRnnOrHf/",
@@ -316,7 +316,7 @@
    "short_en": "Aired on Channel 13",
    "pitch_en": "Guy Lerer aired the video on “HaTzinor” and called me “the genius behind this video”.",
    "pinned": 1,
-   "v_meta": 7751,
+   "v_meta": 7754,
    "v_fb": 3520,
    "v_tt": 875
   },
@@ -326,7 +326,7 @@
    "date": "2026-10-13",
    "title": "קווין כץ. שרוף על הפועל פתח תקווה.",
    "why": "דמות שנולדה ביציע. 27 אלף צפיות ו-800 שיתופים ביום הראשון, רובם מאוהדים שהעבירו הלאה.",
-   "views": 92200,
+   "views": 92400,
    "video": "media/kevin.mp4",
    "poster": "media/kevin.webp",
    "ig": "https://www.instagram.com/reel/DecGxIoIsS3/",
@@ -338,7 +338,7 @@
    "pitch": "קווין כץ, שרוף על הפועל פתח תקווה. 800 שיתופים ביום הראשון.",
    "title_en": "Kevin Katz. Hapoel Petah Tikva till the end.",
    "pitch_en": "Kevin Katz, die-hard Hapoel Petah Tikva fan. 800 shares on day one.",
-   "v_meta": 51200,
+   "v_meta": 51400,
    "v_fb": 9838,
    "v_tt": 41000
   },
@@ -500,10 +500,10 @@
    ],
    "full": "media/sukkot.full.mp4",
    "pitch": "את מי הייתם מזמינים לסוכה?",
-   "views": 3779,
+   "views": 3780,
    "title_en": "Who would you invite to your sukkah?",
    "pitch_en": "Who would you invite to your sukkah?",
-   "v_meta": 2747,
+   "v_meta": 2748,
    "v_fb": 519,
    "v_tt": 1032
   },
@@ -579,7 +579,7 @@
    "cats": [
     "ads"
    ],
-   "views": 7183,
+   "views": 7188,
    "full": "media/rotem.full.mp4",
    "pitch": "מיקרובליידינג, פרסומת קולנועית.",
    "title_en": "Microblading, a cinematic ad",
@@ -587,7 +587,7 @@
    "pinned": 5,
    "goal": "מיקרובליידינג שמצולם כמו טריילר הוליוודי.",
    "goal_en": "Microblading shot like a Hollywood trailer.",
-   "v_meta": 6495,
+   "v_meta": 6500,
    "v_fb": 775,
    "v_tt": 688,
    "wheel": 7
@@ -611,8 +611,8 @@
    "short_en": "Save The Date",
    "pitch_en": "It looks like a parking ticket on the Tesla. Inside: Maya and Daniel are getting married.",
    "goal_en": "Events: an invitation nobody can miss.",
-   "views": 1865,
-   "v_meta": 1514,
+   "views": 1867,
+   "v_meta": 1516,
    "v_fb": 709,
    "v_tt": 351,
    "wheel": 12
@@ -636,8 +636,8 @@
    "pitch_en": "One referee, every color of the league. A teaser for Israel's Premier League.",
    "goal_en": "Sports: every team in one player.",
    "ig": "https://www.instagram.com/reel/DcSvlPvOUJp/",
-   "views": 3178,
-   "v_meta": 2765,
+   "views": 3180,
+   "v_meta": 2767,
    "v_fb": 0,
    "v_tt": 413,
    "wheel": 11
@@ -648,7 +648,7 @@
    "title": "גברת וקנין",
    "short": "גברת וקנין",
    "pitch": "הכלה שעוד לא מבינה שהיא מתחתנת, עד שהדי-ג'יי עולים לבמה.",
-   "views": 1237,
+   "views": 1239,
    "ig": "https://www.instagram.com/reel/DcEZvdrMfJv/",
    "cat": "dj",
    "cats": [
@@ -661,7 +661,7 @@
    "title_en": "Mrs. Vaknin",
    "short_en": "Mrs. Vaknin",
    "pitch_en": "The bride who still doesn't get she's getting married, until the DJs take the stage.",
-   "v_meta": 1237,
+   "v_meta": 1239,
    "v_fb": 0,
    "v_tt": 0
   },
@@ -671,7 +671,7 @@
    "title": "רגע לפני הדרופ",
    "short": "רגע לפני הדרופ",
    "pitch": "קאלופה על הבמה, והאולם מתפוצץ. נעשה יחד עם רן נוריאני.",
-   "views": 1300,
+   "views": 1301,
    "ig": "https://www.instagram.com/reel/DbgXijOMWlf/",
    "cat": "dj",
    "cats": [
@@ -684,7 +684,7 @@
    "title_en": "Right before the drop",
    "short_en": "Right before the drop",
    "pitch_en": "Kalopa on stage, and the hall explodes. Made with Ran Nuriani.",
-   "v_meta": 1300,
+   "v_meta": 1301,
    "v_fb": 0,
    "v_tt": 0
   },
@@ -706,8 +706,8 @@
    "short_en": "Ben Tzur · My Wife",
    "pitch_en": "An animated music video for Ben Tzur's song.",
    "ig": "https://www.instagram.com/reel/DbVba4XsjOA/",
-   "views": 1508,
-   "v_meta": 572,
+   "views": 1509,
+   "v_meta": 573,
    "v_fb": 0,
    "v_tt": 936
   },
